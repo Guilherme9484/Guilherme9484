@@ -41,7 +41,7 @@ Não foi uma linha reta. Cada coisa que aprendi nasceu de um problema que aparec
 
 **Plataforma.** Arquitetura de microsserviços em Node e TypeScript, APIs, bancos de dados, build e publicação de aplicativos móveis.
 
-**Automação.** Troco processo manual por processo automatizado. Uma rotina que levava sete dias passou a levar menos de dois. Um fluxo que exigia trinta acessos manuais passou a exigir três.
+**Automação.** Troco processo manual por processo automatizado, com integrações via API e agentes de IA.
 
 **IA aplicada.** Agentes, orquestração de LLMs, visão computacional e integrações em produção.
 
