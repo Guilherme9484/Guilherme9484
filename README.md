@@ -7,7 +7,7 @@ Hoje sou dev na <strong>OHI</strong> (antiga Olímpia House) e fundador da <stro
 </p>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/guilherme-c-b58428131/">
+  <a href="https://www.linkedin.com/in/guilherme-cosme-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <img src="https://img.shields.io/badge/São_Paulo-Brasil-1f6feb?style=flat-square" alt="São Paulo, Brasil"/>
