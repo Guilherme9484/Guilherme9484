@@ -3,7 +3,7 @@
 <p align="left">
 Desenvolvedor e DevOps. Construo sistemas do servidor físico ao produto no ar.<br/>
 Comecei formatando máquinas num escritório e nunca larguei o cabo de rede.<br/>
-Hoje sou dev na <strong>OHI</strong> (antiga Olímpia House), fundador da <strong>Fluxmind</strong> e CEO da <strong>Lima Hardware</strong>.
+Hoje sou dev na <strong>OHI</strong> (antiga Olímpia House) e fundador da <strong>Fluxmind</strong>.
 </p>
 
 <p align="left">
@@ -36,8 +36,6 @@ Não foi uma linha reta. Cada coisa que aprendi nasceu de um problema que aparec
 **OHI (antiga Olímpia House).** Desenvolvimento e infraestrutura numa imobiliária de alto padrão na Vila Olímpia: sistemas, automação de processos e a operação que sustenta o dia a dia.
 
 **Fluxmind.** Estúdio de software: sites, automações e sistemas sob medida para pequenos negócios — [fluxmind.site](https://fluxmind.site). Produto próprio: o Fluxmind Box, SaaS para estacionamento e lava-rápido.
-
-**Lima Hardware.** CEO desde 2020.
 
 **Infraestrutura.** Servidores Linux, virtualização, orquestração de containers, pipeline de CI/CD, ambientes separados de desenvolvimento, homologação e produção, observabilidade e rotina de backup e recuperação. Rede, firewall, segmentação e gestão de identidade.
 
