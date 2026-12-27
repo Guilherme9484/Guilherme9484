@@ -1,8 +1,9 @@
 <h1 align="left">Guilherme Cosme</h1>
 
 <p align="left">
-Infraestrutura, DevOps e plataforma.<br/>
-Comecei formatando máquinas num escritório e nunca larguei o cabo de rede.
+Desenvolvedor e DevOps. Construo sistemas do servidor físico ao produto no ar.<br/>
+Comecei formatando máquinas num escritório e nunca larguei o cabo de rede.<br/>
+Hoje sou dev na <strong>OHI</strong> (antiga Olímpia House) e fundador da <strong>Fluxmind</strong>.
 </p>
 
 <p align="left">
@@ -26,11 +27,15 @@ Não foi uma linha reta. Cada coisa que aprendi nasceu de um problema que aparec
   </picture>
 </p>
 
-**A leitura curta:** o escritório me deu o negócio, as máquinas me deram a infraestrutura, os processos me deram a automação, e a automação me empurrou para a plataforma. Hoje eu volto de propósito para a infra, que é onde eu sou melhor.
+**A leitura curta:** o escritório me deu o negócio, as máquinas me deram a infraestrutura, os processos me deram a automação, e a automação me empurrou para a plataforma. Comecei como assistente de TI na Olímpia House em 2017; hoje sou dev na OHI, a mesma empresa, e construo produto próprio na Fluxmind.
 
 ---
 
 ## O que eu faço hoje
+
+**OHI (antiga Olímpia House).** Desenvolvimento e infraestrutura numa imobiliária de alto padrão na Vila Olímpia: sistemas, automação de processos e a operação que sustenta o dia a dia.
+
+**Fluxmind.** Estúdio de software: sites, automações e sistemas sob medida para pequenos negócios — [fluxmind.site](https://fluxmind.site). Produto próprio: o Fluxmind Box, SaaS para estacionamento e lava-rápido.
 
 **Infraestrutura.** Servidores Linux, virtualização, orquestração de containers, pipeline de CI/CD, ambientes separados de desenvolvimento, homologação e produção, observabilidade e rotina de backup e recuperação. Rede, firewall, segmentação e gestão de identidade.
 
@@ -46,7 +51,8 @@ Não foi uma linha reta. Cada coisa que aprendi nasceu de um problema que aparec
 
 | Projeto | O que é | Estado |
 |---|---|---|
-| **FluxPark** | Sistema de gestão para lava-rápido. Agenda por slot calculada pela duração do serviço, fila automatizada por telefone, estoque que desconta a porção usada em cada atendimento, e um módulo que manda o balanço semanal para uma IA e devolve sugestões. | Em desenvolvimento |
+| **Fluxmind Box** | SaaS de gestão para estacionamento e lava-rápido: pátio em tempo real, fila e agenda por duração do serviço, estoque que desconta a porção usada em cada atendimento, financeiro, portal do cliente e avisos no WhatsApp. | Em teste com estabelecimentos |
+| **Fluxmind** | Estúdio de software: sites, automações e sistemas sob medida. | No ar — [fluxmind.site](https://fluxmind.site) |
 | **Homelab Proxmox** | Nó Proxmox com templates Debian prontos para clonar e um cache de pacotes em container, para manter um host isolado atualizado sem abrir saída para a internet. | No ar |
 
 ---
@@ -106,4 +112,4 @@ Documento o que faço, inclusive o que dá errado. Mantenho runbooks, registro d
 
 ---
 
-<sub>Sempre aberto a trocar ideia sobre infraestrutura, automação e IA aplicada.</sub>
+<sub>Aberto a projetos de automação, infraestrutura e sistemas sob medida pela Fluxmind — e a trocar ideia sobre DevOps e IA aplicada.</sub>
